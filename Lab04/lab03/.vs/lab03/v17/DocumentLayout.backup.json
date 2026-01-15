@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab04\\lab03\\lab03\\controllers\\ssecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|solutionrelative:lab03\\controllers\\ssecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab04\\lab03\\lab03\\wwwroot\\see.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|solutionrelative:lab03\\wwwroot\\see.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab04\\lab03\\lab03\\services\\sseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|solutionrelative:lab03\\services\\sseservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab04\\lab03\\lab03\\controllers\\rpccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|solutionrelative:lab03\\controllers\\rpccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab04\\lab03\\lab03\\models\\ssemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|solutionrelative:lab03\\models\\ssemessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab04\\lab03\\lab03\\models\\rpcrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|solutionrelative:lab03\\models\\rpcrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab04\\lab03\\lab03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C539EB73-B816-4625-8E2A-FDEC02CD3324}|lab03\\lab03.csproj|solutionrelative:lab03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RpcRequest.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Models\\RpcRequest.cs",
+              "RelativeDocumentMoniker": "lab03\\Models\\RpcRequest.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Models\\RpcRequest.cs",
+              "RelativeToolTip": "lab03\\Models\\RpcRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T20:07:02.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RpcController.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Controllers\\RpcController.cs",
+              "RelativeDocumentMoniker": "lab03\\Controllers\\RpcController.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Controllers\\RpcController.cs",
+              "RelativeToolTip": "lab03\\Controllers\\RpcController.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAKQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:21:47.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Program.cs",
+              "RelativeDocumentMoniker": "lab03\\Program.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Program.cs",
+              "RelativeToolTip": "lab03\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T13:15:45.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SseServices.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Services\\SseServices.cs",
+              "RelativeDocumentMoniker": "lab03\\Services\\SseServices.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Services\\SseServices.cs",
+              "RelativeToolTip": "lab03\\Services\\SseServices.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:43:41.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SseMessage.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Models\\SseMessage.cs",
+              "RelativeDocumentMoniker": "lab03\\Models\\SseMessage.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Models\\SseMessage.cs",
+              "RelativeToolTip": "lab03\\Models\\SseMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:40:41.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "see.html",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\wwwroot\\see.html",
+              "RelativeDocumentMoniker": "lab03\\wwwroot\\see.html",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\wwwroot\\see.html",
+              "RelativeToolTip": "lab03\\wwwroot\\see.html",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-26T17:16:36.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SseController.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Controllers\\SseController.cs",
+              "RelativeDocumentMoniker": "lab03\\Controllers\\SseController.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab04\\lab03\\lab03\\Controllers\\SseController.cs",
+              "RelativeToolTip": "lab03\\Controllers\\SseController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:45:20.71Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

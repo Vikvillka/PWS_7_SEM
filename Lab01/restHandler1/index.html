@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>REST-сервис</title>
+    <script>
+        const apiUrl = "http://localhost:8087/restHandler.bva";
+
+        async function sendRequest(method, params = "") {
+            const response = await fetch(apiUrl + params, { method });
+            const data = await response.json();
+            document.getElementById("result").innerText = JSON.stringify(data, null, 2);
+        }
+
+        function getPost() {
+            const resultValue = document.getElementById("postInput").value;
+            sendRequest("POST", "?RESULT=" + encodeURIComponent(resultValue));
+        }
+
+        function putStack() {
+            const addValue = document.getElementById("putInput").value;
+            sendRequest("PUT", "?ADD=" + encodeURIComponent(addValue));
+        }
+    </script>
+</head>
+<body>
+    <h1>REST-сервис</h1>
+
+    <div>
+        <button onclick="sendRequest('GET')">GET (Получить RESULT)</button>
+    </div>
+    <br />
+
+    <div>
+        <input type="number" id="postInput" placeholder="Введите RESULT">
+        <button onclick="getPost()">POST (Установить RESULT)</button>
+    </div>
+    <br />
+
+    <div>
+        <input type="number" id="putInput" placeholder="Введите ADD">
+        <button onclick="putStack()">PUT (Добавить в стек)</button>
+    </div>
+    <br />
+
+    <div>
+        <button onclick="sendRequest('DELETE')">DELETE (POP из стека)</button>
+    </div>
+    <br />
+
+    <div id="result"></div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+D:\7_SEM_LABS\labs_sem\PWS\Lab1\restHandler1\bin\Debug\restHandler1.dll
+D:\7_SEM_LABS\labs_sem\PWS\Lab1\restHandler1\bin\Debug\restHandler1.pdb
+D:\7_SEM_LABS\labs_sem\PWS\Lab1\restHandler1\obj\Debug\restHandler1.csproj.AssemblyReference.cache
+D:\7_SEM_LABS\labs_sem\PWS\Lab1\restHandler1\obj\Debug\restHandler1.csproj.CoreCompileInputs.cache
+D:\7_SEM_LABS\labs_sem\PWS\Lab1\restHandler1\obj\Debug\restHandler1.dll
+D:\7_SEM_LABS\labs_sem\PWS\Lab1\restHandler1\obj\Debug\restHandler1.pdb

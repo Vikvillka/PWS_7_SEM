@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2BE2DF-FBE7-418F-9B1D-1D2751683B32}|restHandler1\\restHandler1.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab1\\resthandler1\\resthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2BE2DF-FBE7-418F-9B1D-1D2751683B32}|restHandler1\\restHandler1.csproj|solutionrelative:resthandler1\\resthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2BE2DF-FBE7-418F-9B1D-1D2751683B32}|restHandler1\\restHandler1.csproj|D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\resthandler1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BC2BE2DF-FBE7-418F-9B1D-1D2751683B32}|restHandler1\\restHandler1.csproj|solutionrelative:resthandler1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2BE2DF-FBE7-418F-9B1D-1D2751683B32}|restHandler1\\restHandler1.csproj|D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\resthandler1\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC2BE2DF-FBE7-418F-9B1D-1D2751683B32}|restHandler1\\restHandler1.csproj|solutionrelative:resthandler1\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2BE2DF-FBE7-418F-9B1D-1D2751683B32}|restHandler1\\restHandler1.csproj|D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\resthandler1\\web.config||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BC2BE2DF-FBE7-418F-9B1D-1D2751683B32}|restHandler1\\restHandler1.csproj|solutionrelative:resthandler1\\web.config||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\Lab1\\RestHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab1\\RestHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 429,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\restHandler1\\Web.config",
+              "RelativeDocumentMoniker": "restHandler1\\Web.config",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\restHandler1\\Web.config",
+              "RelativeToolTip": "restHandler1\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-05T14:40:21.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\restHandler1\\index.html",
+              "RelativeDocumentMoniker": "restHandler1\\index.html",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\restHandler1\\index.html",
+              "RelativeToolTip": "restHandler1\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-05T14:38:28.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\restHandler1\\Web.config",
+              "RelativeDocumentMoniker": "restHandler1\\Web.config",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\restHandler1\\Web.config",
+              "RelativeToolTip": "restHandler1\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-05T14:08:15.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RestHandler.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\restHandler1\\RestHandler.cs",
+              "RelativeDocumentMoniker": "restHandler1\\RestHandler.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\restHandler1\\RestHandler.cs",
+              "RelativeToolTip": "restHandler1\\RestHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T13:41:29.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RestHandler.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\Lab1\\RestHandler.cs",
+              "RelativeDocumentMoniker": "Lab1\\RestHandler.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab1\\Lab1\\RestHandler.cs",
+              "RelativeToolTip": "Lab1\\RestHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T13:45:19.541Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

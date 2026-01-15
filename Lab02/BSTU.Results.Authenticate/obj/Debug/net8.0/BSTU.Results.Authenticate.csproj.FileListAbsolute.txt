@@ -1,0 +1,12 @@
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\bin\Debug\net8.0\BSTU.Results.Authenticate.deps.json
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\bin\Debug\net8.0\BSTU.Results.Authenticate.dll
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\bin\Debug\net8.0\BSTU.Results.Authenticate.pdb
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\obj\Debug\net8.0\BSTU.Results.Authenticate.csproj.AssemblyReference.cache
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\obj\Debug\net8.0\BSTU.Results.Authenticate.GeneratedMSBuildEditorConfig.editorconfig
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\obj\Debug\net8.0\BSTU.Results.Authenticate.AssemblyInfoInputs.cache
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\obj\Debug\net8.0\BSTU.Results.Authenticate.AssemblyInfo.cs
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\obj\Debug\net8.0\BSTU.Results.Authenticate.csproj.CoreCompileInputs.cache
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\obj\Debug\net8.0\BSTU.Results.Authenticate.dll
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\obj\Debug\net8.0\refint\BSTU.Results.Authenticate.dll
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\obj\Debug\net8.0\BSTU.Results.Authenticate.pdb
+D:\7_SEM_LABS\labs_sem\PWS\Lab02\BSTU.Results.Authenticate\obj\Debug\net8.0\ref\BSTU.Results.Authenticate.dll

@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "lab03.Controllers.RpcController",
+    "Method": "HandleRpc",
+    "RelativePath": "",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

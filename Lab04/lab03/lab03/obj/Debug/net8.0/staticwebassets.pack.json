@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\7sem_where_is_TheEnd\\PVS\\lab04\\lab03\\lab03\\wwwroot\\see.html",
+      "PackagePath": "staticwebassets\\see.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.lab03.props",
+      "PackagePath": "build\\lab03.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.lab03.props",
+      "PackagePath": "buildMultiTargeting\\lab03.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.lab03.props",
+      "PackagePath": "buildTransitive\\lab03.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.lab03.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

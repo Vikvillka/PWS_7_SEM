@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab02", "Lab02\Lab02.csproj", "{57931280-0C0C-4D85-BF9F-DE40912AC7FE}"
+	ProjectSection(ProjectDependencies) = postProject
+		{0F3EE284-02F2-4A6A-83C1-0E01176E965B} = {0F3EE284-02F2-4A6A-83C1-0E01176E965B}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BSTU.Results.Collection", "ResultsCollection\BSTU.Results.Collection.csproj", "{0F3EE284-02F2-4A6A-83C1-0E01176E965B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BSTU.Results.Authenticate", "BSTU.Results.Authenticate\BSTU.Results.Authenticate.csproj", "{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{57931280-0C0C-4D85-BF9F-DE40912AC7FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57931280-0C0C-4D85-BF9F-DE40912AC7FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57931280-0C0C-4D85-BF9F-DE40912AC7FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57931280-0C0C-4D85-BF9F-DE40912AC7FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0F3EE284-02F2-4A6A-83C1-0E01176E965B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F3EE284-02F2-4A6A-83C1-0E01176E965B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F3EE284-02F2-4A6A-83C1-0E01176E965B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F3EE284-02F2-4A6A-83C1-0E01176E965B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB9A11B9-B16F-41B3-A630-143B80CF3BA0}
+	EndGlobalSection
+EndGlobal

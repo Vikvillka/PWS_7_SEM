@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+        }
+
+        label, select, input, button {
+            margin: 5px 0;
+            display: block;
+        }
+
+        #log {
+            margin-top: 20px;
+            padding: 10px;
+            background: #eee;
+            border: 1px solid #ccc;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <label for="method">Метод:</label>
+    <select id="method" onchange="renderInputs()">
+        <option value="Sum">SUM(x, y)</option>
+        <option value="Sub">SUB(x, y)</option>
+        <option value="Mul">MUL(x, y)</option>
+        <option value="Div">DIV(x, y)</option>
+        <option value="Fact">FACT(x)</option>
+    </select>
+
+    <div id="inputs"></div>
+
+    <button onclick="invoke()">Выполнить</button>
+
+    <div id="log"></div>
+
+    <script>
+        const log = document.getElementById("log");
+        const methodSelect = document.getElementById("method");
+        const inputsDiv = document.getElementById("inputs");
+
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("http://localhost:5040/mathhub")
+            .build();
+
+        connection.start()
+            .then(() => log.textContent += "Соединение установлено\n")
+            .catch(err => log.textContent += "Ошибка подключения: " + err + "\n");
+
+        function renderInputs() {
+            const method = methodSelect.value;
+            inputsDiv.innerHTML = "";
+
+            const inputX = document.createElement("input");
+            inputX.type = "number";
+            inputX.id = "x";
+            inputX.placeholder = "x";
+            inputsDiv.appendChild(inputX);
+
+            if (method !== "Fact") {
+                const inputY = document.createElement("input");
+                inputY.type = "number";
+                inputY.id = "y";
+                inputY.placeholder = "y";
+                inputsDiv.appendChild(inputY);
+            }
+        }
+
+        renderInputs();
+
+        async function invoke() {
+            const method = methodSelect.value;
+            const x = parseFloat(document.getElementById("x").value);
+            const yInput = document.getElementById("y");
+            const args = method === "Fact" ? [x] : [x, parseFloat(yInput.value)];
+
+            try {
+                const result = await connection.invoke(method, ...args);
+                log.textContent += `${method}(${args.join(", ")}): ${result}\n`;
+            } catch (err) {
+                log.textContent += `${method}(${args.join(", ")}): ошибка — ${err.message}\n`;
+            }
+        }
+    </script>
+</body>
+</html>

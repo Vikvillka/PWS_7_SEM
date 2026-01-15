@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>BSTU.Results.Collection</id>
+    <version>1.0.0</version>
+    <authors>Vika</authors>
+    <description>Transient-сервис для работы с коллекцией Results в JSON</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="D:\7_SEM_LABS\labs_sem\PWS\Lab02\ResultsCollection\bin\Debug\net8.0\BSTU.Results.Collection.dll" target="lib\net8.0\BSTU.Results.Collection.dll" />
+  </files>
+</package>

@@ -1,0 +1,287 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\lab02\\controllers\\resultscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|solutionrelative:lab02\\controllers\\resultscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\lab02\\initialization\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|solutionrelative:lab02\\initialization\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\lab02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|solutionrelative:lab02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}|BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\bstu.results.authenticate\\authenticateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}|BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj|solutionrelative:bstu.results.authenticate\\authenticateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}|BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\bstu.results.authenticate\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}|BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj|solutionrelative:bstu.results.authenticate\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}|BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\bstu.results.authenticate\\iauthenticateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}|BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj|solutionrelative:bstu.results.authenticate\\iauthenticateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\lab02\\results.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|solutionrelative:lab02\\results.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F3EE284-02F2-4A6A-83C1-0E01176E965B}|ResultsCollection\\BSTU.Results.Collection.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\resultscollection\\resultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F3EE284-02F2-4A6A-83C1-0E01176E965B}|ResultsCollection\\BSTU.Results.Collection.csproj|solutionrelative:resultscollection\\resultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F3EE284-02F2-4A6A-83C1-0E01176E965B}|ResultsCollection\\BSTU.Results.Collection.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\resultscollection\\lockjsonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F3EE284-02F2-4A6A-83C1-0E01176E965B}|ResultsCollection\\BSTU.Results.Collection.csproj|solutionrelative:resultscollection\\lockjsonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F3EE284-02F2-4A6A-83C1-0E01176E965B}|ResultsCollection\\BSTU.Results.Collection.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\resultscollection\\resultitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F3EE284-02F2-4A6A-83C1-0E01176E965B}|ResultsCollection\\BSTU.Results.Collection.csproj|solutionrelative:resultscollection\\resultitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F3EE284-02F2-4A6A-83C1-0E01176E965B}|ResultsCollection\\BSTU.Results.Collection.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\resultscollection\\iresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F3EE284-02F2-4A6A-83C1-0E01176E965B}|ResultsCollection\\BSTU.Results.Collection.csproj|solutionrelative:resultscollection\\iresultservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\lab02\\lab02.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|solutionrelative:lab02\\lab02.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\lab02\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{57931280-0C0C-4D85-BF9F-DE40912AC7FE}|Lab02\\Lab02.csproj|solutionrelative:lab02\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}|BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\bstu.results.authenticate\\bstu.results.authenticate.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}|BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj|solutionrelative:bstu.results.authenticate\\bstu.results.authenticate.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}|BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\bstu.results.authenticate\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{370CA99B-7D08-47AF-ACDF-350CC0A6BFEC}|BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj|solutionrelative:bstu.results.authenticate\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F3EE284-02F2-4A6A-83C1-0E01176E965B}|ResultsCollection\\BSTU.Results.Collection.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab02\\resultscollection\\bstu.results.collection.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0F3EE284-02F2-4A6A-83C1-0E01176E965B}|ResultsCollection\\BSTU.Results.Collection.csproj|solutionrelative:resultscollection\\bstu.results.collection.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 375,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\Program.cs",
+              "RelativeDocumentMoniker": "Lab02\\Program.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\Program.cs",
+              "RelativeToolTip": "Lab02\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:13:07.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResultService.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\ResultsCollection\\ResultService.cs",
+              "RelativeDocumentMoniker": "ResultsCollection\\ResultService.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\ResultsCollection\\ResultService.cs",
+              "RelativeToolTip": "ResultsCollection\\ResultService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:29:25.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "results.json",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\results.json",
+              "RelativeDocumentMoniker": "Lab02\\results.json",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\results.json",
+              "RelativeToolTip": "Lab02\\results.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T13:25:09.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResultsController.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\Controllers\\ResultsController.cs",
+              "RelativeDocumentMoniker": "Lab02\\Controllers\\ResultsController.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\Controllers\\ResultsController.cs",
+              "RelativeToolTip": "Lab02\\Controllers\\ResultsController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:13:20.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAuthenticateService.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\BSTU.Results.Authenticate\\IAuthenticateService.cs",
+              "RelativeDocumentMoniker": "BSTU.Results.Authenticate\\IAuthenticateService.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\BSTU.Results.Authenticate\\IAuthenticateService.cs",
+              "RelativeToolTip": "BSTU.Results.Authenticate\\IAuthenticateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:49:53.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthenticateService.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\BSTU.Results.Authenticate\\AuthenticateService.cs",
+              "RelativeDocumentMoniker": "BSTU.Results.Authenticate\\AuthenticateService.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\BSTU.Results.Authenticate\\AuthenticateService.cs",
+              "RelativeToolTip": "BSTU.Results.Authenticate\\AuthenticateService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:50:50.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\BSTU.Results.Authenticate\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "BSTU.Results.Authenticate\\JwtSettings.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\BSTU.Results.Authenticate\\JwtSettings.cs",
+              "RelativeToolTip": "BSTU.Results.Authenticate\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:45:19.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\Initialization\\SeedData.cs",
+              "RelativeDocumentMoniker": "Lab02\\Initialization\\SeedData.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\Initialization\\SeedData.cs",
+              "RelativeToolTip": "Lab02\\Initialization\\SeedData.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:02:22.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LockJsonService.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\ResultsCollection\\LockJsonService.cs",
+              "RelativeDocumentMoniker": "ResultsCollection\\LockJsonService.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\ResultsCollection\\LockJsonService.cs",
+              "RelativeToolTip": "ResultsCollection\\LockJsonService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:37:15.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResultItem.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\ResultsCollection\\ResultItem.cs",
+              "RelativeDocumentMoniker": "ResultsCollection\\ResultItem.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\ResultsCollection\\ResultItem.cs",
+              "RelativeToolTip": "ResultsCollection\\ResultItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:24:37.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IResultService.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\ResultsCollection\\IResultService.cs",
+              "RelativeDocumentMoniker": "ResultsCollection\\IResultService.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\ResultsCollection\\IResultService.cs",
+              "RelativeToolTip": "ResultsCollection\\IResultService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:25:27.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BSTU.Results.Authenticate.csproj",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj",
+              "RelativeDocumentMoniker": "BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj",
+              "RelativeToolTip": "BSTU.Results.Authenticate\\BSTU.Results.Authenticate.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T14:22:15.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Lab02.csproj",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\Lab02.csproj",
+              "RelativeDocumentMoniker": "Lab02\\Lab02.csproj",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\Lab02.csproj",
+              "RelativeToolTip": "Lab02\\Lab02.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T13:11:16.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\appsettings.json",
+              "RelativeDocumentMoniker": "Lab02\\appsettings.json",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\Lab02\\appsettings.json",
+              "RelativeToolTip": "Lab02\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-03T07:25:25.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\BSTU.Results.Authenticate\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "BSTU.Results.Authenticate\\LoginRequest.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\BSTU.Results.Authenticate\\LoginRequest.cs",
+              "RelativeToolTip": "BSTU.Results.Authenticate\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:48:31.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BSTU.Results.Collection.csproj",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\ResultsCollection\\BSTU.Results.Collection.csproj",
+              "RelativeDocumentMoniker": "ResultsCollection\\BSTU.Results.Collection.csproj",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\Lab02\\ResultsCollection\\BSTU.Results.Collection.csproj",
+              "RelativeToolTip": "ResultsCollection\\BSTU.Results.Collection.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T12:20:46.308Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

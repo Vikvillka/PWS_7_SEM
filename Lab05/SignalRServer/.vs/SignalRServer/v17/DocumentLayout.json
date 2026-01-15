@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF02191-D618-4177-BD60-B855ABDE4F9F}|..\\SignalRClient\\SignalRClient.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab5\\signalrclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab5\\signalrserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab5\\signalrserver\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|solutionrelative:wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab5\\signalrserver\\hubs\\mathhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|solutionrelative:hubs\\mathhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab5\\signalrserver\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab5\\signalrserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|d:\\7_sem_labs\\labs_sem\\pws\\lab5\\signalrserver\\signalrserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F592CEA5-2581-40DF-82A4-0A5CF3826DC6}|SignalRServer.csproj|solutionrelative:signalrserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-14T07:08:26.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SignalRServer",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\SignalRServer.csproj",
+              "RelativeDocumentMoniker": "SignalRServer.csproj",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\SignalRServer.csproj",
+              "RelativeToolTip": "SignalRServer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T07:08:16.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-14T07:03:22.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "wwwroot\\index.html",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\wwwroot\\index.html",
+              "RelativeToolTip": "wwwroot\\index.html",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-14T07:02:03.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MathHub.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\Hubs\\MathHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\MathHub.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\Hubs\\MathHub.cs",
+              "RelativeToolTip": "Hubs\\MathHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:00:50.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRClient\\Program.cs",
+              "RelativeDocumentMoniker": "..\\SignalRClient\\Program.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRClient\\Program.cs",
+              "RelativeToolTip": "..\\SignalRClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:00:46.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\7_SEM_LABS\\labs_sem\\PWS\\lab5\\SignalRServer\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:51:05.318Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

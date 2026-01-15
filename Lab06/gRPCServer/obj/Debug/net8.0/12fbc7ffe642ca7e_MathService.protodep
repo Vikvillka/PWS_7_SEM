@@ -1,0 +1,2 @@
+obj\Debug\net8.0\Protos/MathService.cs \
+obj\Debug\net8.0\Protos/MathServiceGrpc.cs: Protos/MathService.proto

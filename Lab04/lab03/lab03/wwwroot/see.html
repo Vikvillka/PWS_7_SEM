@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>SSE Events</title>
+</head>
+<body>
+    <h1>SSE Events Monitor</h1>
+    <div id="events"></div>
+
+    <script>
+        const eventsDiv = document.getElementById('events');
+
+        function connectSSE() {
+            const eventSource = new EventSource('/events');
+
+            eventSource.onopen = function () {
+                addMessage('Connected to SSE server');
+            };
+
+            eventSource.onerror = function () {
+                addMessage('Connection error - reconnecting...');
+            };
+
+   
+            eventSource.addEventListener('SUM', function (event) {
+                const data = JSON.parse(event.data);
+                if (data.result !== undefined) {
+                    addMessage(`SUM: Result = ${data.result}`);
+                } else if (data.error !== undefined) {
+                    addMessage(`SUM: Error = ${data.error}`);
+                }
+            });
+
+            eventSource.addEventListener('SUB', function (event) {
+                const data = JSON.parse(event.data);
+                if (data.result !== undefined) {
+                    addMessage(`SUB: Result = ${data.result}`);
+                } else if (data.error !== undefined) {
+                    addMessage(`SUB: Error = ${data.error}`);
+                }
+            });
+
+            eventSource.addEventListener('MUL', function (event) {
+                const data = JSON.parse(event.data);
+                if (data.result !== undefined) {
+                    addMessage(`MUL: Result = ${data.result}`);
+                } else if (data.error !== undefined) {
+                    addMessage(`MUL: Error = ${data.error}`);
+                }
+            });
+
+            eventSource.addEventListener('DIV', function (event) {
+                const data = JSON.parse(event.data);
+                if (data.result !== undefined) {
+                    addMessage(`DIV: Result = ${data.result}`);
+                } else if (data.error !== undefined) {
+                    addMessage(`DIV: Error = ${data.error}`);
+                }
+            });
+
+            eventSource.addEventListener('FACT', function (event) {
+                const data = JSON.parse(event.data);
+                if (data.result !== undefined) {
+                    addMessage(`FACT: Result = ${data.result}`);
+                } else if (data.error !== undefined) {
+                    addMessage(`FACT: Error = ${data.error}`);
+                }
+            });
+        }
+
+        function addMessage(message) {
+            const eventElement = document.createElement('div');
+            eventElement.textContent = `[${new Date().toLocaleTimeString()}] ${message}`;
+            eventsDiv.appendChild(eventElement);
+            eventsDiv.scrollTop = eventsDiv.scrollHeight;
+        }
+
+      
+        window.onload = connectSSE;
+    </script>
+</body>
+</html>
